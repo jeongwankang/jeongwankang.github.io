@@ -2,13 +2,14 @@ cv:
   name: Jeongwan Kang
   label: Postdoctoral Researcher
   location: Seoul, Republic of Korea
-  summary: Near-field ISAC, RIS-aided localization and radio SLAM, AI-driven multimodal sensing, and LEO positioning for 6G.
+  summary: Near-field ISAC, RIS-aided localization and radio SLAM, AI-driven multimodal sensing, LEO-PNT, and 3GPP standardization for 6G.
 
   sections:
     Research Interests:
-      - bullet: "Near-field ISAC: RIS-aided localization and radio SLAM, from FR3 to sub-THz"
-      - bullet: "AI-driven multimodal sensing: radar/vision-aided beam management and digital twins"
-      - bullet: "NTN and standards: LEO positioning and 3GPP 5G NR standardization"
+      - bullet: "**Near-field ISAC**: RIS-aided localization and radio SLAM, from FR3 to sub-THz"
+      - bullet: "**AI-driven multimodal sensing**: radar/vision-aided beam management and digital twins"
+      - bullet: "**LEO-PNT**: LEO positioning with signals of opportunity (SoOP) and NTN–TN integration"
+      - bullet: "**3GPP standardization**: 5G NR (MIMO, V2X, positioning) and 6G (ISAC, NTN, AI/ML)"
 
     Education:
       - institution: Hanyang University
@@ -45,7 +46,7 @@ cv:
         position: Visiting Postdoctoral Researcher
         location: Gothenburg, Sweden
         start_date: 2025-04
-        end_date: 2025-11
+        end_date: 2026-03
         highlights:
           - "Host: Prof. Henk Wymeersch"
       - company: Chalmers University of Technology
