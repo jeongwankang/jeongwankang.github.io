@@ -1,39 +1,40 @@
-"TWC":
-  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7693
+"J1":
   color: "#00629B"
-"TVT":
-  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=25
+"J2":
   color: "#00629B"
-"WCL":
-  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962382
-  color: "#1f7a8c"
-"CL":
-  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4234
-  color: "#1f7a8c"
-"Access":
-  url: https://ieeeaccess.ieee.org/
-  color: "#5a6b7b"
-"ICASSP":
+"J3":
+  color: "#00629B"
+"J4":
+  color: "#00629B"
+"J5":
+  color: "#00629B"
+"J6":
+  color: "#00629B"
+"J7":
+  color: "#00629B"
+"J8":
+  color: "#00629B"
+"J9":
+  color: "#00629B"
+"C1":
   color: "#b5651d"
-"GLOBECOM":
+"C2":
   color: "#b5651d"
-"ICC":
+"C3":
   color: "#b5651d"
-"ICT Express":
-  color: "#5a6b7b"
-"JCS":
+"C4":
   color: "#b5651d"
-"GC Wkshps":
+"C5":
   color: "#b5651d"
-"ICC Wkshps":
+"C6":
   color: "#b5651d"
-"ISAC":
+"C7":
   color: "#b5651d"
-"SPAWC":
+"C8":
   color: "#b5651d"
-"ICTC":
-  color: "#8a8a8a"
-"Allerton":
+"C9":
   color: "#b5651d"
-"IC-NIDC":
-  color: "#8a8a8a"
+"C10":
+  color: "#b5651d"
+"C11":
+  color: "#b5651d"

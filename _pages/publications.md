@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: "Full list in reverse chronological order. For citation metrics, see my Google Scholar profile."
+description: "J = journal article, C = conference paper. Impact factors (IF) and JIF percentiles are from the latest JCR."
 nav: true
 nav_order: 2
 ---

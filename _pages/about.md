@@ -37,3 +37,19 @@ My research focuses on how 6G radio signals can be used not only to communicate,
 Alongside algorithm design and performance analysis, I work on over-the-air ISAC testbeds and standards-oriented inventions. My work has led to U.S. and Korean patents, including 5G NR standard-essential patents that were part of a portfolio transferred to Hyundai Motor Company and Kia. I currently lead a National Research Foundation of Korea (NRF) postdoctoral project on digital-twin-assisted near-field ISAC-SLAM with RIS.
 
 I am always happy to discuss collaborations. Feel free to reach out by email.
+
+### Honors and Awards
+
+- **Excellent Doctor of Philosophy Award**, Hanyang University, 2025
+- **Huawei ICT Talent Development Scholarship**, Huawei, 2023
+- **KICS Conference Best Paper Awards** (2018, 2019, 2026) and **Grand Prize** (2020)
+
+### Academic Service
+
+- **Journal reviewer:** IEEE Trans. Wireless Commun., IEEE Trans. Commun., IEEE Trans. Signal Process., IEEE Trans. Veh. Technol., IEEE Trans. Mobile Comput., IEEE Internet Things J., IEEE Wireless Commun. Lett., IEEE Commun. Lett.
+- **Conference reviewer:** IEEE GLOBECOM, IEEE ICC, IEEE ICASSP, IEEE SPAWC
+
+### Teaching
+
+- **Graduate Teaching Fellow**, ITE3013 Wireless Communication, Hanyang University, Fall 2021
+- **Graduate Teaching Assistant**, Random Processes, Hanyang University, Spring 2017
