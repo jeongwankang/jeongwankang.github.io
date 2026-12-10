@@ -94,11 +94,32 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_testbed/";
             },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%72%6B%64%77%6A%64%64%68%6B%73%37%37@%68%61%6E%79%61%6E%67.%61%63.%6B%72", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=SybOVbkAAAAJ", "_blank");
+        },
+      },{
         id: 'social-orcid',
         title: 'ORCID',
         section: 'Socials',
         handler: () => {
           window.open("https://orcid.org/0000-0002-1708-1690", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/jeongwan-kang-421567332", "_blank");
         },
       },{
         id: 'social-github',
