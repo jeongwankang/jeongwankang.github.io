@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-05-01
+date: 2026-09-01
 inline: true
 related_posts: false
 ---
 
-Selected for the **NRF Postdoctoral Fellowship** (National Research Foundation of Korea) as principal investigator.
+Started my **NRF Domestic Postdoctoral Research Fellowship** as principal investigator, on digital twin-assisted near-field ISAC-SLAM with RIS.

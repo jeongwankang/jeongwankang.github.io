@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-11-15
+date: 2026-12-08
 inline: true
 related_posts: false
 ---
 
-Our paper on Wi-Fi indoor localization with delay pre-compensation has been accepted to **IEEE GLOBECOM 2026 Workshops**.
+Two papers, on digital twin-enabled beam prediction for multi-TRP networks and on delay pre-compensation for multi-AP Wi-Fi localization, appear at **IEEE GLOBECOM 2026 Workshops** in Macao.

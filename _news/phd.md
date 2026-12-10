@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-02-20
+date: 2025-02-28
 inline: true
 related_posts: false
 ---
 
-I received my **Ph.D.** from Hanyang University and joined the Beyond-G Global Innovation Research Center as a postdoctoral researcher.
+Received my **Ph.D.** from Hanyang University with the **Excellent Doctor of Philosophy Award**, and joined the Beyond-G Global Innovation Center as a postdoctoral researcher.

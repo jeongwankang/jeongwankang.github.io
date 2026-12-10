@@ -12,4 +12,4 @@ I study the fundamental limits and practical algorithms for LEO-PNT: **performan
 
 **Topics:** carrier-phase positioning · Doppler processing · NTN · Fisher information analysis
 
-Related: {% cite kang2024leopnt %}
+Related: {% cite kang2024leopnt yang2026pilotfree %}

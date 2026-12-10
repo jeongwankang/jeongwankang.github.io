@@ -1,42 +1,86 @@
 cv:
   name: Jeongwan Kang
   label: Postdoctoral Researcher
-  location: Seoul, Korea
-  summary: Wireless communication, sensing and positioning for 6G — RIS-aided localization and SLAM, ISAC, mmWave beam management, and LEO-PNT.
+  location: Seoul, Republic of Korea
+  summary: Near-field ISAC, RIS-aided localization and radio SLAM, AI-driven multimodal sensing, and LEO positioning for 6G.
 
   sections:
+    Research Interests:
+      - bullet: "Near-field ISAC: RIS-aided localization and radio SLAM, from FR3 to sub-THz"
+      - bullet: "AI-driven multimodal sensing: radar/vision-aided beam management and digital twins"
+      - bullet: "NTN and standards: LEO positioning and 3GPP 5G NR standardization"
+
     Education:
       - institution: Hanyang University
-        location: Seoul, Korea
+        location: Seoul, Republic of Korea
         area: Electronic Engineering
         studyType: Ph.D.
+        start_date: 2019-03
         end_date: 2025-02
         highlights:
+          - "Thesis: Channel Sensing Duration Optimization and Localization in 6G"
           - "Advisor: Prof. Sunwoo Kim"
       - institution: Hanyang University
-        location: Seoul, Korea
+        location: Seoul, Republic of Korea
         area: Electronic Engineering
-        studyType: M.S.
+        studyType: M.Sc.
+        start_date: 2017-03
+        end_date: 2019-02
       - institution: Hanyang University
-        location: Seoul, Korea
+        location: Seoul, Republic of Korea
         area: Electronic Engineering
-        studyType: B.S.
+        studyType: B.Sc.
+        start_date: 2013-03
+        end_date: 2017-02
 
     Experience:
-      - company: Beyond-G Global Innovation Research Center, Hanyang University
+      - company: Beyond-G Global Innovation Center, Hanyang University
         position: Postdoctoral Researcher
-        location: Seoul, Korea
+        location: Seoul, Republic of Korea
         start_date: 2025-03
         end_date: present
+        highlights:
+          - "Host: Prof. Sunwoo Kim"
+      - company: Chalmers University of Technology
+        position: Visiting Postdoctoral Researcher
+        location: Gothenburg, Sweden
+        start_date: 2025-04
+        end_date: 2025-11
+        highlights:
+          - "Host: Prof. Henk Wymeersch"
+      - company: Chalmers University of Technology
+        position: Visiting Scholar
+        location: Gothenburg, Sweden
+        start_date: 2022-06
+        end_date: 2022-08
+        highlights:
+          - "Host: Prof. Henk Wymeersch"
 
-    Awards:
-      - title: NRF Postdoctoral Fellowship (Principal Investigator)
-        date: 2026
-        awarder: National Research Foundation of Korea
+    Research Projects:
+      - bullet: "**Principal Investigator**, NRF Domestic Postdoctoral Research Fellowship (2026.09 – 2027.08) — _Digital Twin-assisted Near-field ISAC-SLAM with RIS: Large-scale Validation and Real-time Implementation_"
+      - bullet: "**Participating Researcher**, ETRI Korea–Finland Collaborative Research Project (2025.03 – present) — radio–visual multimodal sensing and communications with the University of Oulu"
+      - bullet: "**Participating Researcher**, 3GPP 5G NR Standardisation and Patent Creation Project, Hanyang University (2018.08 – present) — standards-oriented inventions for NR V2X, positioning, ISAC, NTN and MIMO"
+      - bullet: "**Research Project Assistant**, 5G/Unmanned Vehicle Research Center, Hanyang University (2017.05 – 2022.10) — beam tracking and location-aware beamforming for mmWave"
+
+    Honors and Awards:
+      - title: Excellent Doctor of Philosophy Award
+        date: 2025
+        awarder: Hanyang University
+      - title: Huawei ICT Talent Development Scholarship
+        date: 2023
+        awarder: Huawei
+      - title: KICS Conference Best Paper Awards (2018, 2019, 2026) and Grand Prize (2020)
+        awarder: Korean Institute of Communications and Information Sciences
 
     Patents and Technology Transfer:
-      - title: Granted patents — 3 U.S. and 7 Korean
-        awarder: USPTO / KIPO
-      - title: Technology transfer to Hyundai Motor Group
-        date: 2024-02
-        awarder: Hanyang University
+      - bullet: "5 registered U.S. patents and 7 registered Korean patents, including 5G NR/3GPP-mapped patents (full list on the publications page)"
+      - bullet: "Five-family 5G NR standard-patent portfolio transferred to Hyundai Motor Company and Kia Corporation (2023)"
+
+    Teaching and Mentoring:
+      - bullet: "**Graduate Teaching Fellow**, ITE3013 Wireless Communication, Hanyang University (Fall 2021) — taught undergraduates and prepared lecture material"
+      - bullet: "**Graduate Teaching Assistant**, Random Processes, Hanyang University (Spring 2017)"
+      - bullet: "Mentored junior researchers on conference publications; one mentored paper received a KICS Best Paper Award (2020)"
+
+    Professional Service:
+      - bullet: "Journal reviewer: IEEE Trans. Wireless Commun., IEEE Trans. Commun., IEEE Trans. Signal Process., IEEE Trans. Veh. Technol., IEEE Trans. Mobile Comput., IEEE Internet Things J., IEEE Wireless Commun. Lett., IEEE Commun. Lett."
+      - bullet: "Conference reviewer: IEEE GLOBECOM, IEEE ICC, IEEE ICASSP, IEEE SPAWC"

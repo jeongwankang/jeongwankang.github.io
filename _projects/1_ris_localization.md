@@ -12,4 +12,4 @@ My work exploits this structure for **single-anchor localization** and **simulta
 
 **Topics:** near-field channel modeling · path classification · Cramér–Rao bounds · RIS-aided SLAM
 
-Related: {% cite kang2025nearfield %}
+Related: {% cite kang2025nearfield kang2026spawc choe2026nfslam kang2022globecom %}
