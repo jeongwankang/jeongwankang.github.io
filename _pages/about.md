@@ -50,49 +50,48 @@ He is a co-inventor of five U.S. and seven Korean registered patents, several of
 - **AI-driven multimodal sensing:** radar/vision-aided beam management and digital twins
 - **LEO-PNT:** LEO positioning with signals of opportunity (SoOP) and NTN–TN integration
 - **3GPP standardization:** 5G NR (MIMO, V2X, positioning) and 6G (ISAC, NTN, AI/ML)
+{: .interests}
 
 ### Education
 
-- **Ph.D. in Electronic Engineering**, Hanyang University, Seoul, Korea, Mar. 2019 – Feb. 2025
-  - Thesis: _Channel Sensing Duration Optimization and Localization in 6G_
-  - Advisor: [**Prof. Sunwoo Kim**](https://wsl.hanyang.ac.kr/professor)
-- **M.Sc. in Electronic Engineering**, Hanyang University, Seoul, Korea, Mar. 2017 – Feb. 2019
-- **B.Sc. in Electronic Engineering**, Hanyang University, Seoul, Korea, Mar. 2013 – Feb. 2017
+- <span class="d">Mar. 2019 – Feb. 2025</span>**Ph.D. in Electronic Engineering**, Hanyang University, Korea
+  <span class="sub">Thesis: _Channel Sensing Duration Optimization and Localization in 6G_ · Advisor: [Prof. Sunwoo Kim](https://wsl.hanyang.ac.kr/professor)</span>
+- <span class="d">Mar. 2017 – Feb. 2019</span>**M.Sc. in Electronic Engineering**, Hanyang University, Korea
+- <span class="d">Mar. 2013 – Feb. 2017</span>**B.Sc. in Electronic Engineering**, Hanyang University, Korea
 
 ### Research Experience
 
-- **Postdoctoral Researcher**, [**Beyond-G Global Innovation Center**](https://beyond-g.hanyang.ac.kr/), Hanyang University, Korea, Mar. 2025 – Present
-  - Host: [**Prof. Sunwoo Kim**](https://wsl.hanyang.ac.kr/professor)
-- **Visiting Postdoctoral Researcher**, Chalmers University of Technology, Sweden, Apr. 2025 – Mar. 2026
-  - Host: [**Prof. Henk Wymeersch**](http://tinyurl.com/hwymeers), [**CROSSNET**](https://sites.google.com/site/hwymeers/research-group)
-- **Visiting Scholar**, Chalmers University of Technology, Sweden, Jun. 2022 – Aug. 2022
-  - Host: [**Prof. Henk Wymeersch**](http://tinyurl.com/hwymeers)
+- <span class="d">Mar. 2025 – Present</span>**Postdoctoral Researcher**, [Beyond-G Global Innovation Center](https://beyond-g.hanyang.ac.kr/), Hanyang University, Korea
+  <span class="sub">Host: [Prof. Sunwoo Kim](https://wsl.hanyang.ac.kr/professor)</span>
+- <span class="d">Apr. 2025 – Mar. 2026</span>**Visiting Postdoctoral Researcher**, Chalmers University of Technology, Sweden
+  <span class="sub">Host: [Prof. Henk Wymeersch](http://tinyurl.com/hwymeers), [CROSSNET](https://sites.google.com/site/hwymeers/research-group)</span>
+- <span class="d">Jun. 2022 – Aug. 2022</span>**Visiting Scholar**, Chalmers University of Technology, Sweden
+  <span class="sub">Host: [Prof. Henk Wymeersch](http://tinyurl.com/hwymeers)</span>
 
 ### Funded Projects
 
-- **[2026–2027]** **Principal Investigator**, Domestic Postdoctoral Research Fellowship, National Research Foundation of Korea (NRF) — _Digital Twin-assisted Near-field ISAC-SLAM with RIS: Large-scale Validation and Real-time Implementation_ (KRW 60 million; grant RS-2026-25580440)
+- <span class="d">Sep. 2026 – Aug. 2027</span>**Principal Investigator**, NRF Domestic Postdoctoral Research Fellowship
+  <span class="sub">_Digital Twin-assisted Near-field ISAC-SLAM with RIS: Large-scale Validation and Real-time Implementation_ · National Research Foundation of Korea · KRW 60 million (RS-2026-25580440)</span>
 
 ### Honors and Awards
 
-- **[2025]** **Excellent Doctor of Philosophy Award**, Hanyang University
-- **[2023]** **Huawei ICT Talent Development Scholarship**, Huawei
-- **[2018–2026]** **KICS Conference Best Paper Awards** (2018, 2019, 2026) and **Grand Prize** (2020), Korean Institute of Communications and Information Sciences
+- <span class="d">2025</span>**Excellent Doctor of Philosophy Award**, Hanyang University
+- <span class="d">2023</span>**Huawei ICT Talent Development Scholarship**, Huawei
+- <span class="d">2018 – 2026</span>**KICS Conference Best Paper Awards** (2018, 2019, 2026) and **Grand Prize** (2020)
+  <span class="sub">Korean Institute of Communications and Information Sciences</span>
 
 ### Academic Services
 
 - **Journal reviewer**
-  - IEEE Transactions on Wireless Communications
-  - IEEE Transactions on Communications
-  - IEEE Transactions on Signal Processing
-  - IEEE Transactions on Vehicular Technology
-  - IEEE Transactions on Mobile Computing
-  - IEEE Internet of Things Journal
-  - IEEE Wireless Communications Letters
-  - IEEE Communications Letters
-- **Conference reviewer:** IEEE GLOBECOM, IEEE ICC, IEEE ICASSP, IEEE SPAWC
+  <span class="sub">IEEE Trans. Wireless Commun. · IEEE Trans. Commun. · IEEE Trans. Signal Process. · IEEE Trans. Veh. Technol. · IEEE Trans. Mobile Comput. · IEEE Internet Things J. · IEEE Wireless Commun. Lett. · IEEE Commun. Lett.</span>
+- **Conference reviewer**
+  <span class="sub">IEEE GLOBECOM · IEEE ICC · IEEE ICASSP · IEEE SPAWC</span>
 
 ### Teaching
 
-- **ITE3013 Wireless Communication**, Graduate Teaching Fellow, Hanyang University, Fall 2021 — taught undergraduates and prepared the lecture material
-- **Random Processes**, Graduate Teaching Assistant, Hanyang University, Spring 2017 — assignment and examination preparation and marking
-- Mentored junior researchers on conference publications; one mentored paper received a KICS Best Paper Award (2020)
+- <span class="d">Fall 2021</span>**Graduate Teaching Fellow**, ITE3013 Wireless Communication, Hanyang University
+  <span class="sub">Taught undergraduates and prepared the lecture material</span>
+- <span class="d">Spring 2017</span>**Graduate Teaching Assistant**, Random Processes, Hanyang University
+  <span class="sub">Assignment and examination preparation and marking</span>
+- **Mentoring**
+  <span class="sub">Mentored junior researchers on conference publications; one mentored paper received a KICS Best Paper Award (2020)</span>

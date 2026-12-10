@@ -2,15 +2,41 @@
 layout: default
 ---
 <style>
+  /* name + icons */
   .post-title .name-links { margin-left: 0.6rem; white-space: nowrap; }
   .post-title .name-links a { font-size: 1.35rem; margin-right: 0.45rem; color: var(--global-text-color-light); vertical-align: middle; }
   .post-title .name-links a:hover { color: var(--global-theme-color); }
-  .profile .more-info { font-family: inherit; text-align: center; }
-  .profile .more-info p { display: block; margin: 0; font-size: 0.84rem; line-height: 1.5; white-space: nowrap; }
-  .about-section > p { text-align: justify; }
-  .about-section h3 { margin-top: 1.6rem; }
-  .about-section ul { padding-left: 1.2rem; }
-  .about-section li { margin-bottom: 0.35rem; }
+
+  /* photo + affiliation */
+  @media (min-width: 576px) { .post .profile { width: 24%; } }
+  .profile .more-info { font-family: inherit; text-align: center; margin-top: 0.6rem; }
+  .profile .more-info p { display: block; margin: 0; font-size: 0.8rem; line-height: 1.5; color: var(--global-text-color-light); }
+
+  /* bio */
+  .about-section > p { text-align: justify; hyphens: auto; }
+
+  /* section headings */
+  .about-section h3 {
+    clear: both;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-bottom: 0.35rem;
+    margin: 2.4rem 0 0.9rem;
+  }
+
+  /* entries */
+  .about-section ul { list-style: none; padding-left: 0; margin-bottom: 0; }
+  .about-section ul > li { margin-bottom: 0.7rem; line-height: 1.5; }
+  .about-section ul > li::after { content: ""; display: table; clear: both; }
+  .about-section .d { float: right; margin-left: 1rem; color: var(--global-text-color-light); font-size: 0.9rem; white-space: nowrap; }
+  .about-section .sub { display: block; font-size: 0.9rem; color: var(--global-text-color-light); margin-top: 0.1rem; }
+  .about-section ul.interests > li { padding-left: 1rem; position: relative; }
+  .about-section ul.interests > li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--global-theme-color); }
+  @media (max-width: 575px) { .about-section .d { float: none; display: block; margin-left: 0; } }
 </style>
 <div class="post">
   <header class="post-header">
