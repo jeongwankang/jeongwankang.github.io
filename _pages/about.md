@@ -2,7 +2,24 @@
 layout: about
 title: about
 permalink: /
-subtitle: Postdoctoral Researcher · Beyond-G Global Innovation Center · <a href='https://www.hanyang.ac.kr/'>Hanyang University</a>
+subtitle: Postdoctoral Researcher, Hanyang University
+
+header_links:
+  - title: Google Scholar
+    icon: ai ai-google-scholar
+    url: https://scholar.google.com/citations?user=SybOVbkAAAAJ
+  - title: LinkedIn
+    icon: fa-brands fa-linkedin
+    url: https://www.linkedin.com/in/jeongwan-kang-421567332
+  - title: GitHub
+    icon: fa-brands fa-github
+    url: https://github.com/jeongwankang
+  - title: Email
+    icon: fa-solid fa-envelope
+    url: mailto:rkdwjddhks77@hanyang.ac.kr
+  - title: CV
+    icon: ai ai-cv
+    url: /assets/pdf/cv.pdf
 
 profile:
   align: right
@@ -11,45 +28,44 @@ profile:
   more_info: >
     <p>Beyond-G Global Innovation Center</p>
     <p>Department of Electronic Engineering</p>
-    <p>Hanyang University, Seoul 04763, Korea</p>
+    <p>Hanyang University, Seoul, Korea</p>
 
-selected_papers: true
-social: true
+selected_papers: false
+social: false
 
 announcements:
-  enabled: true
-  scrollable: true
-  limit: 8
+  enabled: false
 
 latest_posts:
   enabled: false
 ---
 
-I am a postdoctoral researcher at the **Beyond-G Global Innovation Center**, Hanyang University, working with Prof. Sunwoo Kim. I received my B.Sc., M.Sc., and Ph.D. degrees in Electronic Engineering from Hanyang University, completing my Ph.D. in 2025 with a thesis on channel sensing duration optimization and localization in 6G. From April 2025 to March 2026, I was a visiting postdoctoral researcher at **Chalmers University of Technology**, Sweden, hosted by Prof. Henk Wymeersch, where I had also visited as a Ph.D. student in 2022.
+**Jeongwan Kang** is a postdoctoral researcher at the [**Beyond-G Global Innovation Center**](https://beyond-g.hanyang.ac.kr/), Hanyang University, Seoul, Korea, working with [**Prof. Sunwoo Kim**](https://wsl.hanyang.ac.kr/professor). He received the B.Sc., M.Sc., and Ph.D. degrees in Electronic Engineering from Hanyang University in 2017, 2019, and 2025, respectively. From April 2025 to March 2026, he was a visiting postdoctoral researcher in the [**research group**](https://sites.google.com/site/hwymeers/research-group) of [**Prof. Henk Wymeersch**](http://tinyurl.com/hwymeers) at **Chalmers University of Technology**, Sweden, where he had also been a visiting scholar in 2022.
 
-My research focuses on how 6G radio signals can be used not only to communicate, but also to locate devices and map the environment:
-
-- **Near-field ISAC**: RIS-aided localization and radio SLAM, from FR3 to sub-THz
-- **AI-driven multimodal sensing**: radar/vision-aided beam management and digital twins
-- **LEO-PNT**: LEO positioning with signals of opportunity (SoOP) and NTN–TN integration
-- **3GPP standardization**: 5G NR (MIMO, V2X, positioning) and 6G (ISAC, NTN, AI/ML)
-
-Alongside algorithm design and performance analysis, I work on over-the-air ISAC testbeds and standards-oriented inventions. My work has led to U.S. and Korean patents, including 5G NR standard-essential patents that were part of a portfolio transferred to Hyundai Motor Company and Kia. I currently lead a National Research Foundation of Korea (NRF) postdoctoral project on digital-twin-assisted near-field ISAC-SLAM with RIS.
-
-I am always happy to discuss collaborations. Feel free to reach out by email.
+His research interests include near-field integrated sensing and communication (ISAC), RIS-aided localization and radio SLAM from FR3 to sub-THz, AI-driven multimodal sensing for beam management and digital twins, LEO positioning with signals of opportunity and NTN–TN integration, and 3GPP 5G NR/6G standardization. He is a co-inventor of five U.S. and seven Korean registered patents, several of which are mapped to 5G NR specifications and were part of a standard-patent portfolio transferred to Hyundai Motor Company and Kia Corporation. He received the Excellent Doctor of Philosophy Award from Hanyang University in 2025 and currently leads a National Research Foundation of Korea (NRF) postdoctoral research fellowship as principal investigator.
 
 ### Honors and Awards
 
-- **Excellent Doctor of Philosophy Award**, Hanyang University, 2025
-- **Huawei ICT Talent Development Scholarship**, Huawei, 2023
-- **KICS Conference Best Paper Awards** (2018, 2019, 2026) and **Grand Prize** (2020)
+- **[2026–2027]** **Principal Investigator, NRF Domestic Postdoctoral Research Fellowship**, National Research Foundation of Korea — _Digital Twin-assisted Near-field ISAC-SLAM with RIS: Large-scale Validation and Real-time Implementation_ (KRW 60 million; grant RS-2026-25580440)
+- **[2025]** **Excellent Doctor of Philosophy Award**, Hanyang University
+- **[2023]** **Huawei ICT Talent Development Scholarship**, Huawei
+- **[2018–2026]** **KICS Conference Best Paper Awards** (2018, 2019, 2026) and **Grand Prize** (2020), Korean Institute of Communications and Information Sciences
 
-### Academic Service
+### Academic Services
 
-- **Journal reviewer:** IEEE Trans. Wireless Commun., IEEE Trans. Commun., IEEE Trans. Signal Process., IEEE Trans. Veh. Technol., IEEE Trans. Mobile Comput., IEEE Internet Things J., IEEE Wireless Commun. Lett., IEEE Commun. Lett.
+- **Journal reviewer**
+  - IEEE Transactions on Wireless Communications
+  - IEEE Transactions on Communications
+  - IEEE Transactions on Signal Processing
+  - IEEE Transactions on Vehicular Technology
+  - IEEE Transactions on Mobile Computing
+  - IEEE Internet of Things Journal
+  - IEEE Wireless Communications Letters
+  - IEEE Communications Letters
 - **Conference reviewer:** IEEE GLOBECOM, IEEE ICC, IEEE ICASSP, IEEE SPAWC
 
 ### Teaching
 
-- **Graduate Teaching Fellow**, ITE3013 Wireless Communication, Hanyang University, Fall 2021
-- **Graduate Teaching Assistant**, Random Processes, Hanyang University, Spring 2017
+- **ITE3013 Wireless Communication**, Graduate Teaching Fellow, Hanyang University, Fall 2021 — taught undergraduates and prepared the lecture material
+- **Random Processes**, Graduate Teaching Assistant, Hanyang University, Spring 2017 — assignment and examination preparation and marking
+- Mentored junior researchers on conference publications; one mentored paper received a KICS Best Paper Award (2020)
