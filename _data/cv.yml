@@ -1,0 +1,42 @@
+cv:
+  name: Jeongwan Kang
+  label: Postdoctoral Researcher
+  location: Seoul, Korea
+  summary: Wireless communication, sensing and positioning for 6G — RIS-aided localization and SLAM, ISAC, mmWave beam management, and LEO-PNT.
+
+  sections:
+    Education:
+      - institution: Hanyang University
+        location: Seoul, Korea
+        area: Electronic Engineering
+        studyType: Ph.D.
+        end_date: 2025-02
+        highlights:
+          - "Advisor: Prof. Sunwoo Kim"
+      - institution: Hanyang University
+        location: Seoul, Korea
+        area: Electronic Engineering
+        studyType: M.S.
+      - institution: Hanyang University
+        location: Seoul, Korea
+        area: Electronic Engineering
+        studyType: B.S.
+
+    Experience:
+      - company: Beyond-G Global Innovation Research Center, Hanyang University
+        position: Postdoctoral Researcher
+        location: Seoul, Korea
+        start_date: 2025-03
+        end_date: present
+
+    Awards:
+      - title: NRF Postdoctoral Fellowship (Principal Investigator)
+        date: 2026
+        awarder: National Research Foundation of Korea
+
+    Patents and Technology Transfer:
+      - title: Granted patents — 3 U.S. and 7 Korean
+        awarder: USPTO / KIPO
+      - title: Technology transfer to Hyundai Motor Group
+        date: 2024-02
+        awarder: Hanyang University

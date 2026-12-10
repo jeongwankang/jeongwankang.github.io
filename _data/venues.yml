@@ -1,0 +1,21 @@
+"TWC":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7693
+  color: "#00629B"
+"TVT":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=25
+  color: "#00629B"
+"WCL":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962382
+  color: "#1f7a8c"
+"CL":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4234
+  color: "#1f7a8c"
+"Access":
+  url: https://ieeeaccess.ieee.org/
+  color: "#5a6b7b"
+"ICASSP":
+  color: "#b5651d"
+"GLOBECOM":
+  color: "#b5651d"
+"ICC":
+  color: "#b5651d"
