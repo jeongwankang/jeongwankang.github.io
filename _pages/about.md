@@ -6,7 +6,7 @@ subtitle: Postdoctoral Researcher · Beyond-G Global Innovation Center · <a hre
 
 profile:
   align: right
-  image: prof_pic.jpg # TODO: replace assets/img/prof_pic.jpg with your photo
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>Beyond-G Global Innovation Center</p>
