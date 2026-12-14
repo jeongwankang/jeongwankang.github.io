@@ -42,7 +42,7 @@ latest_posts:
 
 **Jeongwan Kang** is a postdoctoral researcher at the [**Beyond-G Global Innovation Center**](https://beyond-g.hanyang.ac.kr/), Hanyang University, Seoul, Korea, working with [**Prof. Sunwoo Kim**](https://wsl.hanyang.ac.kr/professor). He received the B.Sc., M.Sc., and Ph.D. degrees in Electronic Engineering from Hanyang University in 2017, 2019, and 2025, respectively. From April 2025 to March 2026, he was a visiting postdoctoral researcher in the [**CROSSNET**](https://sites.google.com/site/hwymeers/research-group) group of [**Prof. Henk Wymeersch**](http://tinyurl.com/hwymeers) at **Chalmers University of Technology**, Sweden, where he had also been a visiting scholar in 2022.
 
-He is a co-inventor of five U.S. and seven Korean registered patents, several of which are mapped to 5G NR specifications and were part of a standard-patent portfolio transferred to Hyundai Motor Company and Kia Corporation. He received the Excellent Doctor of Philosophy Award from Hanyang University in 2025 and currently leads a National Research Foundation of Korea (NRF) postdoctoral research fellowship as principal investigator.
+He is a co-inventor of five U.S. and seven Korean registered patents, several of which are mapped to 5G NR specifications and were part of a standard-patent portfolio transferred to Hyundai Motor Company and Kia Corporation. He received the Outstanding Ph.D. Dissertation Award from Hanyang University in 2025 and currently leads a National Research Foundation of Korea (NRF) postdoctoral research fellowship as principal investigator.
 
 ### Research Interests
 
@@ -75,7 +75,7 @@ He is a co-inventor of five U.S. and seven Korean registered patents, several of
 
 ### Honors and Awards
 
-- <span class="d">2025</span>**Excellent Doctor of Philosophy Award**, Hanyang University
+- <span class="d">2025</span>**Outstanding Ph.D. Dissertation Award**, Hanyang University
 - <span class="d">2023</span>**Huawei ICT Talent Development Scholarship**, Huawei
 - <span class="d">2018 – 2026</span>**KICS Conference Best Paper Awards** (2018, 2019, 2026) and **Grand Prize** (2020)
   <span class="sub">Korean Institute of Communications and Information Sciences</span>
